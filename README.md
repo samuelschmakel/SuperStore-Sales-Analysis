@@ -2,7 +2,7 @@
 
 An end-to-end analytics project: raw retail transaction data is loaded into SQL Server, modeled into a star schema, and analyzed in an interactive Power BI report.
 
-![Report overview](images/category_page.png)
+![Report overview]
 
 ## Business Questions
 
@@ -11,8 +11,8 @@ Which product categories and sub-categories drive the most sales and profit?
 ## Dataset
 
 - **Source:** [Sample Superstore on Kaggle](https://www.kaggle.com/datasets/naveenkumar20bps1137/sample-superstore)
-- **Size:** 9,994 order lines _(confirm against your source table)_
-- **Period:** 2014–2017 _(confirm against your data)_
+- **Size:** 9,994 order lines
+- **Period:** 2014–2017
 - **Content:** U.S. retail orders with product, customer, geography, shipping, sales, quantity, discount, and profit fields
 
 ## Tools
