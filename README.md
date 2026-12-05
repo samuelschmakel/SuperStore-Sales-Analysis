@@ -2,8 +2,6 @@
 
 An end-to-end analytics project: raw retail transaction data is loaded into SQL Server, modeled into a star schema, and analyzed in an interactive Power BI report.
 
-![Report overview]
-
 ## Business Questions
 
 Which product categories and sub-categories drive the most sales and profit?
